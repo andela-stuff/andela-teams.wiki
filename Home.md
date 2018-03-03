@@ -23,4 +23,4 @@ This project, `andela-teams`, is the web UI for the `Andela Teams` project.
 * Appendix
 
     * [Source Code References](Source-Code-References)
-    * [Miscellaneous](Miscellaneous)
+    * [Miscellaneous](https://github.com/andela-stuff/andela-teams-core/wiki/Miscellaneous)
