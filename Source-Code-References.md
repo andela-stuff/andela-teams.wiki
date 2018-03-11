@@ -2,4 +2,6 @@ This document lists certain Github repositories I referenced during the executio
 
 * https://github.com/wesbos/Learn-Redux
 
+* https://github.com/emasys/More-Recipe
+
 * https://github.com/zachang/HelloBooks
