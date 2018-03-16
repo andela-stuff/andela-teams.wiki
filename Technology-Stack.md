@@ -10,6 +10,8 @@ This project uses [JsDoc](http://usejsdoc.org/) for (exportable) code comments.
 
 ## Resources
 
+> * [How to Build a Todo App Using React, Redux, and Immutable.js](https://www.sitepoint.com/how-to-build-a-todo-app-using-react-redux-and-immutable-js/)
+
 > * [Learn Redux](https://learnredux.com/)
 
 > * [JSDoc-Style-Guide](https://github.com/shri/JSDoc-Style-Guide)
