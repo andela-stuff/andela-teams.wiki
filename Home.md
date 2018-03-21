@@ -7,6 +7,7 @@ This project, `andela-teams`, is the web UI for the `Andela Teams` project.
 
 * Conventions
 
+    * https://github.com/andela/engineering-playbook/tree/master/5.%20Developing/Conventions
     * [Branch Naming Conventions](https://github.com/andela-stuff/andela-teams-core/wiki/Branch-Naming-Conventions)
     * [Commit Message Conventions](https://github.com/andela-stuff/andela-teams-core/wiki/Commit-Message-Conventions)
     * [Pull Request Naming and Description Conventions](https://github.com/andela-stuff/andela-teams-core/wiki/Pull-Request-Naming-and-Description-Conventions)
